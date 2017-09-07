@@ -8,4 +8,4 @@
 
 [What to expect](https://github.com/Ekultek/Zeus-Scanner/wiki/What-to-expect)
 
-[How does it work]()
+[How does it work](https://github.com/Ekultek/Zeus-Scanner/wiki/How-Zeus-works)
