@@ -1,0 +1,1 @@
+# Comprehensive collection of screenshots
