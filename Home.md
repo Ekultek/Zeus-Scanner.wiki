@@ -2,8 +2,8 @@
 
 ***
 
-[User Guide]()
+[User Guide](https://github.com/Ekultek/Zeus-Scanner/wiki/User-Guide)
 
-[Screenshots]()
+[Screenshots](https://github.com/Ekultek/Zeus-Scanner/wiki/Screenshots)
 
-[Functionality]()
+[Functionality](https://github.com/Ekultek/Zeus-Scanner/wiki/Functionaility)
