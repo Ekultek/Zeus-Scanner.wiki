@@ -2,7 +2,7 @@
 
 #### Here you will find an over view on basic functionality of Zeus and how it works.
 
-[Using sqlmap flags]()
+[Using sqlmap flags](https://github.com/Ekultek/Zeus-Scanner/wiki/Passing-flags-to-sqlmap)
 
 [Showing verbose output]()
 
