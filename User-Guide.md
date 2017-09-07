@@ -4,7 +4,7 @@
 
 [Using sqlmap flags](https://github.com/Ekultek/Zeus-Scanner/wiki/Passing-flags-to-sqlmap)
 
-[Showing verbose output]()
+[Showing verbose output](https://github.com/Ekultek/Zeus-Scanner/wiki/Verbose-ouput)
 
 [What to expect]()
 
