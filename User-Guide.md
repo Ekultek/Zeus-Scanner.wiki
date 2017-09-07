@@ -6,6 +6,6 @@
 
 [Showing verbose output](https://github.com/Ekultek/Zeus-Scanner/wiki/Verbose-ouput)
 
-[What to expect]()
+[What to expect](https://github.com/Ekultek/Zeus-Scanner/wiki/What-to-expect)
 
 [How does it work]()
