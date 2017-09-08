@@ -10,4 +10,4 @@
 
 [Screenshots](https://github.com/Ekultek/Zeus-Scanner/wiki/Screenshots)
 
-[Functionality](https://github.com/Ekultek/Zeus-Scanner/wiki/Functionaility)
+[Functionality](https://github.com/Ekultek/Zeus-Scanner/wiki/Functionality)
