@@ -1,4 +1,4 @@
-# Zeus Scanner - Advanced dork scanning
+# Zeus Scanner - Advanced dork search
 
 #### Zeus is an advanced dork search tool that is capable of bypassing search engine API calls, captchas, and IP blocking from to many requests. It has the functionality to launch run connect to sqlmap's API along with connect to nmap's API and process requests from both.
 
