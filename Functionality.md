@@ -93,7 +93,6 @@
 #### These options affect how the program will run
 
     --verbose           Run the application in verbose mode (more output)
-    --show-requests     Show all HTTP requests made by the application
     --batch             Skip the questions and run in default batch mode
     --update            Update to the latest development version
     --hide              Hide the banner during running
