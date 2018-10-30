@@ -1,6 +1,5 @@
 # Comprehensive collection of screenshots
 
-
 ***
 
 Using a proxy to do the URL scraping:
